@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <div class="nav-inside">
+          <b> <a class="logo">[AR]</a></b>
+          <ul class="nav-links" type="none">
+            <li>
+              <a href="#about"><b>ABOUT</b></a>
+            </li>
+            <li>
+              <a href="#projects"><b>PROJECTS</b></a>
+            </li>
+            <li>
+              <a href="#GALLERY"><b>GALLERY</b></a>
+            </li>
+            <li>
+              <a href="#Achievements"><b>ACHIEVEMENTS</b></a>
+            </li>
+            <li>
+              <a href="#contact"><b>CONTACT</b></a>
+            </li>
+            <button class="hireme-btn" onclick="location.href = '#contact'">
+              <b>HIRE ME</b>
+            </button>
+          </ul>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section id="hero-section">
+        <video
+          src="./Video.mp4"
+          autoplay
+          muted
+          loop
+          playsinline
+          id="hero-video"
+        ></video>
+        <div class="hero-overlay">
+          <div class="hero-content">
+            <div class="hero-left-content">
+              <p id="hero-title" style="color: white; opacity: 0.5">
+                FULL STACK DEVELOPER AND DESIGNER
+              </p>
+              <h2>ABDUL<br />RAHMAN<br />SHAIK</h2>
+              <p id="hero-tagline">
+                I craft digital experiences that are fast,<br />
+                beautiful, and built to last.
+              </p>
+              <div id="hero-btns">
+                <button
+                  class="getstarted-btn"
+                  onclick="location.href = '#projects'"
+                >
+                  <b>GET STARTED</b>
+                </button>
+                <button class="knowmore-btn" onclick="location.href = '#about'">
+                  <b>KNOW MORE</b>
+                </button>
+              </div>
+            </div>
+
+            <div class="hero-right-content">
+              <img src="./pic1.jpeg" id="hero-img" />
+            </div>
+          </div>
+        </div>
+      </section>
+      <hr color="red" size="3.5px" width="100%" />
+
+      <section id="about">
+        <div class="about-left-content">
+          <p style="color: white; padding-bottom: 10px; font-weight: bolder">
+            01 ABOUT ME
+          </p>
+          <h1 align="left" style="font-weight: 700; font-size: 45px">
+            WHO I AM
+          </h1>
+          <p id="about-left-text" style="padding-top: 50px; font-size: 25px">
+            I'm a Information Technology student at Seshadri Rao<br />
+            Gudlavalleru Engineering College with a passion for building
+            products that matter. I combine engineering rigour with design
+            sensibility and AI Power to ship polished, user-centric software.
+          </p>
+          <br />
+          <p style="color: white; opacity: 0.5; margin-bottom: 5px">
+            Over the past 3 years I've worked across the full stack — from
+            designing pixel-perfect interfaces in Figma to architecting scalable
+            APIs in Node.js. I believe great software is invisible: it just
+            works, beautifully.
+          </p>
+
+          <button
+            onclick="location.href = '#contact'"
+            class="hireme-btn"
+            style="font-weight: 900"
+          >
+            Lets Talk
+          </button>
+        </div>
+
+        <div class="about-right-content">
+          <div id="skill-card">C</div>
+          <div id="skill-card">JAVA</div>
+          <div id="skill-card">HTML</div>
+          <div id="skill-card">CSS</div>
+          <div id="skill-card">JS</div>
+          <div id="skill-card">SQL</div>
+          <div id="skill-card">OS</div>
+          <div id="skill-card">DBMS</div>
+          <div id="skill-card">System Design</div>
+          <div id="skill-card">GEN-AI TOOLS</div>
+        </div>
+      </section>
+      <hr color="red" size="3.5px" width="100%" />
+
+      <section id="projects">
+        <p class="section-label">02 WHAT I'VE BUILT</p>
+        <h1 class="section-heading">PROJECTS</h1>
+
+        <div class="projects">
+          <div class="project-card featured">
+            <img
+              class="project-image"
+              src="./images/lib-project.png"
+              alt="Library Management System"
+            />
+            <div class="project-content">
+              <h3>SMART LIBRARY MANAGEMENT SYSTEM</h3>
+              <p class="project-description">
+                Built a Smart library management system for our IT Department
+                library in our college and implemented different roles like
+                student, faculty and librarian. Features include book issuing,
+                returning, adding books and searching by book or author name.
+              </p>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <img
+              class="project-image"
+              src="./images/learnloop-project.png"
+              alt="LearnLoop"
+            />
+            <div class="project-content">
+              <h3>LEARNLOOP</h3>
+              <p class="project-description">
+                A PWA mobile web app for sharing study materials and notes as
+                PDFs without login or signup. Users can download materials or
+                preview them directly on the website.
+              </p>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <img
+              class="project-image"
+              src="./images/level-up-project.png"
+              alt="Level Up"
+            />
+            <div class="project-content">
+              <h3>LEVEL UP</h3>
+              <p class="project-description">
+                Built a PWA mobile app for daily task management with offline
+                support, using Three.js for interactive 3D animations inspired
+                by Solo Leveling.
+              </p>
+            </div>
+          </div>
+
+          <div class="project-card featured">
+            <img
+              class="project-image"
+              src="./images/work-near-u-project.png"
+              alt="Work Near U"
+            />
+            <div class="project-content">
+              <h3>WORK NEAR U</h3>
+              <p class="project-description">
+                A real-time platform for blue-collar workers to find nearby job
+                opportunities. Local people can find experienced workers using
+                their pincode and contact them directly.
+              </p>
+            </div>
+          </div>
+
+          <div class="project-card featured">
+            <img
+              class="project-image"
+              src="./images/Screenshot 2026-12-09 161857.png"
+              alt="Professional Portfolio"
+            />
+            <div class="project-content">
+              <h3>PROFESSIONAL PORTFOLIO</h3>
+              <p class="project-description">
+                Built a personal portfolio website for Prof. Dr. B. Srinivasu
+                Kumar to showcase his achievements, general information and
+                research papers.
+              </p>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <img
+              class="project-image"
+              src="./images/civicconnect-project.png"
+              alt="CivicConnect"
+            />
+            <div class="project-content">
+              <h3>CIVIC CONNECT</h3>
+              <p class="project-description">
+                A progressive web app built for citizens to report civic issues
+                and concerns to local authorities.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <hr color="red" size="3.5px" width="100%" />
+
+     <section id="Achievements">
+
+    <div class="achievement-header">
+        
+        <p class="section-label">ACHIEVEMENTS</p>
+        <h2 class="section-heading">Milestones</h2>
+    </div>
+
+    <div class="timeline">
+
+        <div class="timeline-line"></div>
+
+        <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-connector"></div>
+
+            <div class="timeline-content"><B style="color: red; font-weight: 700;">2026</B>
+                <h3>Winning Streak in 3rd year</h3>
+                <p>🏆1st prize in the departmental technical competition(CRACK THE SYNTAX) <br>🏆1st prize in the departmental technical competition(BRAIN BYTE BATTLE)<br>
+🏆1st prize in the National level technical event(AI VIDEO GENERATION) conducted by DHANEKULA engineering college in DHANUSH 2026.</p>
+            </div>
+        </div>
+
+        
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-connector"></div>
+
+            <div class="timeline-content">
+                <B style="color: red; font-weight: 700;">2025</B>
+                <h3>Events Organized</h3>
+                <p>Code Relay,Code and conqure
+Organized and conducted the code relay,code and conqure events which had a participation of more than 100 students.</p>
+            </div>
+        </div>
+
+        <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-connector"></div>
+
+            <div class="timeline-content">
+                <B style="color: red; font-weight: 700;">2024</B>
+                <h3>SmartBridge</h3>
+                <p>Completed MERN stack internship at SMART BRIDGE which helped me gain hands-on experience in full-stack development.</p>
+            </div>
+        </div>
+            
+        <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-connector"></div>
+
+            <div class="timeline-content">
+                <B style="color: red; font-weight: 700;">2024</B>
+                <h3>DEXTRITY</h3>
+                <p>Completed a competitive summer internship at DEXTRITY, working on the Full stack development.It improved my web designing skilld and enhanced my problem-solving abilities.</p>
+            </div>
+        </div>
+
+                <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-connector"></div>
+
+            <div class="timeline-content">
+                <B style="color: red; font-weight: 700;">2023</B>
+                <h3>2<sup>nd</sup>Place</h3>
+                <p>I've achieved 2nd place in the technical competition conducted by our department.</p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<hr color="red" size="3.5px" width="100%" />    
+
+<section id="contact">
+    <div class="contact-container">
+
+        <!-- Section Heading -->
+        <div class="contact-header">
+            <h2>LET'S CONNECT<span>.</span></h2>
+            <p>Have an opportunity or project in mind?
+                Feel free to get in touch.
+            </p>
+        </div>
+
+        
+        <div class="contact-content">
+
+            <!-- Contact Information -->
+            <div class="contact-info">
+                <h3>Get In Touch</h3>
+
+                <div class="contact-item">
+                    <h4>Email</h4>
+                    <a href="mailto:rahmanabdulshaik@gmail.com">
+                        rahmanabdulshaik@gmail.com
+                    </a>
+                </div>
+
+                <div class="contact-item">
+                    <h4>Location</h4>
+                    <p>Andhra Pradesh, India</p>
+                </div>
+
+                <div class="contact-item">
+                    <h4>Social Profiles</h4>
+                    <div class="social-links">
+                        <a href="https://github.com/Abdul-Rahman-2005"
+                           target="_parent">GitHub</a>
+
+                        <a href="https://www.linkedin.com/in/abdulrahmanshaik/" target="_parent">LinkedIn</a>
+
+                        <a href="https://www.instagram.com/sk_abdul_rahman_2005/" target="_parent">Instagram</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form">
+                <h3>Send Me a Message</h3>
+
+                <form action="#" method="POST">
+
+                    <input type="text"
+                           placeholder="Your Name"
+                           name="name"
+                           required>
+
+                    <input type="email"
+                           placeholder="Your Email"
+                           name="email"
+                           required>
+
+                    <input type="text"
+                           placeholder="Subject"
+                           name="subject"
+                           required>
+
+                    <textarea name="message"
+                              placeholder="Your Message"
+                              rows="6"
+                              required></textarea>
+
+                    <button type="submit">
+                        SEND MESSAGE ↗
+                    </button>
+
+                </form>
+            </div>
+
+        </div>
+
+        <footer class="contact-footer">
+            <p>© 2026 Abdul Rahman. All Rights Reserved.</p>
+            <a href="#top">BACK TO TOP ↑</a>
+        </footer>
+
+    </div>
+</section>
+
+    </main>
+   
+  </body>
+</html>
