@@ -1,0 +1,186 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Information</title>
+
+    <style>
+        * {
+            font-family: Arial, sans-serif;
+            box-sizing: border-box;
+        }
+
+        p {
+            color: #555;
+        }
+
+        #main-heading {
+            color: darkblue;
+            text-align: center;
+        }
+
+        .course {
+            background-color: #eaf2ff;
+            padding: 10px;
+            margin: 10px;
+        }
+
+        h1, p {
+            font-family: Arial, sans-serif;
+        }
+
+        div p {
+            color: #2563eb;
+        }
+
+        div > p {
+            font-weight: bold;
+        }
+
+        h2 + p {
+            color: green;
+        }
+
+        h2 ~ p {
+            font-style: italic;
+        }
+
+        input[type="text"] {
+            border: 2px solid blue;
+            padding: 8px;
+        }
+
+        button:hover {
+            background-color: darkblue;
+            color: white;
+        }
+
+        input:focus {
+            background-color: #fffacd;
+        }
+
+        li:first-child {
+            color: green;
+        }
+
+        li:last-child {
+            color: red;
+        }
+
+        li:nth-child(2) {
+            font-weight: bold;
+        }
+
+        .description::first-letter {
+            font-size: 25px;
+            color: red;
+        }
+
+        .description::first-line {
+            font-weight: bold;
+        }
+
+        h1::before {
+            content: "📚 ";
+        }
+
+        h1::after {
+            content: " 🎓";
+        }
+
+        body {
+            background-color: #f4f7fc;
+            margin: 20px;
+        }
+
+        .container {
+            background-color: white;
+            padding: 20px;
+            max-width: 800px;
+            margin: auto;
+            border-radius: 10px;
+        }
+
+        input, button {
+            margin: 8px 0;
+            padding: 8px;
+        }
+
+        button {
+            background-color: royalblue;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        a {
+            color: blue;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1 id="main-heading">Course Information</h1>
+
+        <h2>About Our Courses</h2>
+
+        <p class="description">
+            We provide professional courses to improve your technical skills.
+            Learn programming and become a software developer.
+        </p>
+
+        <div class="course">
+            <p>Our courses include practical sessions and real-time projects.</p>
+        </div>
+
+        <h2>Available Courses</h2>
+
+        <ul>
+            <li>Full Stack Development</li>
+            <li>Java Programming</li>
+            <li>Python Programming</li>
+            <li>Data Structures and Algorithms</li>
+        </ul>
+
+        <h2>Student Details</h2>
+
+        <p>Enter your details below to register for a course.</p>
+
+        <form>
+            <label>Student Name:</label><br>
+            <input type="text" placeholder="Enter your name"><br>
+
+            <label>Email:</label><br>
+            <input type="email" placeholder="Enter your email"><br>
+
+            <label>Phone Number:</label><br>
+            <input type="text" placeholder="Enter phone number"><br>
+
+            <label>Select Course:</label><br>
+            <select>
+                <option>Full Stack Development</option>
+                <option>Java Programming</option>
+                <option>Python Programming</option>
+            </select><br><br>
+
+            <button type="submit">Register</button>
+            <button type="reset">Reset</button>
+        </form>
+
+
+        <h2>More Information</h2>
+
+        <p>
+            Visit <a href="https://www.w3schools.com/css/">W3Schools CSS</a>
+            to learn more about CSS.
+        </p>
+
+    </div>
+
+</body>
+</html>
