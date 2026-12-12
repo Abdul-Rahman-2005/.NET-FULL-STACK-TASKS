@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login</title>
+    <link rel="stylesheet" href="../CSS/login-style.css">
+    <script src="../JS/script.js" defer></script>
+</head>
+<body>
+    <h1 style="background-color: black;border-radius: 10px;color: white;text-align: center;">Login Form</h1>
+    <form id="login-form">
+        <fieldset class="userdata">
+            <legend>Login Form</legend>
+            <label for="username" >Username:</label>
+            <input type="text" id="username" name="username" required placeholder="Enter your Name"><br><br>
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" required placeholder="Enter your password"><br><br>
+            <button type="button" onclick="login()">Login</button> <button type="button" onclick="window.location.href='Register.html'">Register</button>
+        </fieldset>
+    </form>
+</body>
+</html>
