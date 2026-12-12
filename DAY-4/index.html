@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="./styles.css">
+    <script src="./StudentInfo.js" defer></script>
+
+    <title>Student Information Form</title>
+</head>
+<body>
+
+    <h1 align="center" style="color:white; background-color:black; text-shadow:3px 3px 3px #8b0404;">
+        Student Information Form
+    </h1>
+
+    <form id="Information-Form">
+
+        <fieldset class="student-info">
+            <legend>STUDENT INFORMATION</legend>
+
+            <label for="name">Name:</label>
+            <input type="text" id="name" placeholder="Enter your name" required>
+            <br><br>
+
+            <label for="age">Age:</label>
+            <input type="number" id="age" placeholder="Enter your age" required>
+            <br><br>
+
+            <label for="roll">Roll:</label>
+            <input type="number" id="roll" placeholder="Enter your roll number" required>
+            <br><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" placeholder="Enter your email" required>
+            <br><br>
+
+            <label for="phone">Phone:</label>
+            <input type="tel" id="phone" placeholder="Enter your phone number" required>
+            <br><br>
+
+        </fieldset>
+
+        <fieldset class="course-info">
+            <legend>COURSE INFORMATION</legend>
+
+            <label for="course">Course:</label>
+
+            <select id="course" required>
+                <option value="">Select a course</option>
+                <option value="BCA">BCA</option>
+                <option value="BSC">BSC</option>
+                <option value="BTECH">BTECH</option>
+            </select>
+
+            <br><br>
+
+            <label for="year">Passout Year:</label>
+            <input type="number" id="year" placeholder="Enter your graduation year" required>
+            <br><br>
+
+        </fieldset>
+
+        <fieldset class="address-info">
+            <legend>ADDRESS INFORMATION</legend>
+
+            <label for="address">Address:</label>
+            <textarea id="address" placeholder="Enter your address" required></textarea>
+            <br><br>
+
+        </fieldset>
+
+        <button type="submit">Submit</button>
+
+    </form>
+
+</body>
+</html>
