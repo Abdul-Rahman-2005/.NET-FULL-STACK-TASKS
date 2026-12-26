@@ -1,0 +1,106 @@
+<div class="details-page">
+  <div class="container py-5">
+
+    <!-- Loading -->
+    @if (loading) {
+    <div class="loading-container">
+      <div class="spinner-border text-danger"></div>
+      <p>Loading show details...</p>
+    </div>
+    }
+
+    <!-- Error -->
+    @if (errorMessage && !loading) {
+    <div class="error-container">
+      <h4>Unable to load show</h4>
+      <p>{{ errorMessage }}</p>
+      <a routerLink="/shows" class="back-btn">Back to Shows</a>
+    </div>
+    }
+
+    <!-- Show Details -->
+    @if (show && !loading) {
+    <div class="details-card">
+
+      <div class="row g-0">
+
+        <!-- Poster -->
+        <div class="col-md-4">
+          <img [src]="show.image?.original || show.image?.medium || 'https://placehold.co/400x600?text=No+Image'"
+            [alt]="show.name" class="details-poster">
+        </div>
+
+        <!-- Information -->
+        <div class="col-md-8">
+          <div class="details-content">
+
+            <a routerLink="/shows" class="back-link">
+              ← Back to Shows
+            </a>
+
+            <h1>{{ show.name }}</h1>
+
+            <div class="rating-row">
+              <span class="rating-badge">
+                ★ {{ show.rating?.average ?? 'N/A' }}
+              </span>
+
+              <span class="status-badge">
+                {{ show.status | showStatus }}
+              </span>
+
+              <span class="rating-label">
+                {{ show.rating?.average | ratingStatus }}
+              </span>
+            </div>
+
+            <h5>Description</h5>
+
+            <div class="description" [innerHTML]="show.summary || 'No description available.'">
+            </div>
+
+            <div class="details-info">
+              <div>
+                <span>Language</span>
+                <strong>{{ show.language || 'Not Available' }}</strong>
+              </div>
+
+              <div>
+                <span>Runtime</span>
+                <strong>{{ show.runtime | runtimeFormat }}</strong>
+              </div>
+
+              <div>
+                <span>Genres</span>
+                <strong>{{ show.genres | genreFormat }}</strong>
+              </div>
+
+              <div>
+                <span>Premiered</span>
+                <strong>{{ show.premiered || 'Not Available' }}</strong>
+              </div>
+            </div>
+
+            <div class="action-buttons">
+
+              @if (show.officialSite) {
+              <a [href]="show.officialSite" target="_blank" rel="noopener noreferrer" class="official-btn">
+                Official Website
+              </a>
+              }
+
+              <a [routerLink]="['/shows', show.id, 'episodes']" class="episodes-btn">
+                View Episodes
+              </a>
+
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+    }
+
+  </div>
+</div>

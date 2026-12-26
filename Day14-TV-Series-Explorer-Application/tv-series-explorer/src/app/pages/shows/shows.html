@@ -1,0 +1,110 @@
+<div class="shows-page">
+  <div class="container py-4">
+
+    <!-- Page heading -->
+    <div class="page-heading mb-4">
+      <h1>TV Shows</h1>
+      <p>Explore popular shows and discover something new.</p>
+    </div>
+
+    <!-- Search -->
+    <div class="search-container mb-4">
+      <div class="search-box">
+        <input type="text" placeholder="Search TV shows..." [(ngModel)]="searchText" (keyup.enter)="searchShows()">
+        <button (click)="searchShows()">Search</button>
+      </div>
+    </div>
+
+    <!-- Filters -->
+    <div class="filter-section mb-4">
+      <div class="filter-header">
+        <h5>Filter Shows</h5>
+        <button class="reset-btn" (click)="clearFilters()">Clear All</button>
+      </div>
+
+      <div class="row g-3">
+        <div class="col-6 col-md-3">
+          <select class="form-select" [(ngModel)]="selectedLanguage" (change)="applyFilters()">
+            <option value="">All Languages</option>
+            @for (language of languages; track language) {
+            <option [value]="language">{{ language }}</option>
+            }
+          </select>
+        </div>
+
+        <div class="col-6 col-md-3">
+          <select class="form-select" [(ngModel)]="selectedGenre" (change)="applyFilters()">
+            <option value="">All Genres</option>
+            @for (genre of genres; track genre) {
+            <option [value]="genre">{{ genre }}</option>
+            }
+          </select>
+        </div>
+
+        <div class="col-6 col-md-3">
+          <select class="form-select" [(ngModel)]="selectedRating" (change)="applyFilters()">
+            <option value="">All Ratings</option>
+            <option value="high">8 and Above</option>
+            <option value="medium">6 to Below 8</option>
+            <option value="low">Below 6</option>
+          </select>
+        </div>
+
+        <div class="col-6 col-md-3">
+          <select class="form-select" [(ngModel)]="selectedStatus" (change)="applyFilters()">
+            <option value="">All Status</option>
+            <option value="Running">Running</option>
+            <option value="Ended">Ended</option>
+            <option value="To Be Determined">To Be Determined</option>
+            <option value="In Development">In Development</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <!-- Results heading -->
+    <div class="results-header mb-3">
+      <h4>Explore Shows</h4>
+      <span>{{ filteredShows.length }} results</span>
+    </div>
+
+    <!-- Loading -->
+    @if (loading) {
+    <div class="loading-container">
+      <div class="spinner-border text-danger"></div>
+      <p>Loading TV shows...</p>
+    </div>
+    }
+
+    <!-- Error -->
+    @if (errorMessage && !loading) {
+    <div class="alert alert-danger">
+      {{ errorMessage }}
+      <button class="btn btn-sm btn-outline-danger ms-2" (click)="searchText ? searchShows() : getAllShows()">
+        Retry
+      </button>
+    </div>
+    }
+
+    <!-- Shows grid -->
+    @if (!loading && !errorMessage && filteredShows.length > 0) {
+    <div class="row g-4">
+      @for (show of filteredShows; track show.id) {
+      <div class="col-6 col-md-4 col-lg-3 col-xl-3">
+        <app-show-card [show]="show"></app-show-card>
+      </div>
+      }
+    </div>
+    }
+
+    <!-- Empty result -->
+    @if (!loading && !errorMessage && filteredShows.length === 0) {
+    <div class="empty-container">
+      <h4>No shows found</h4>
+      <p>Try searching with another name or changing the filters.</p>
+      <button (click)="clearFilters()">Show All TV Shows</button>
+    </div>
+    }
+
+  </div>
+</div>
